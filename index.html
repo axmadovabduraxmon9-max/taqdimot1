@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boy Market — Telefonlar, Gadjetlar, Uy-ro'zg'or va Fast Food</title>
+  <meta name="description" content="Telefonlar, gadjetlar, uy-ro'zg'or buyumlari va fast food chegirmalar bilan. Telefon: +998 90 752 08 83, Manzil: Chamanzor ko'chasi, «Keyin» yonida." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sarlavha -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Chamanzor Market bosh sahifa">
+        <span class="logo-mark">C</span>
+        <span class="logo-text">Boy <b>Market</b><small>telefon · gadjet · uy-ro'zg'or · fast food</small></span>
+      </a>
+
+      <div class="header-contacts">
+        <a href="tel:+998907520883" class="contact-pill">
+          <span class="icon">📞</span>
+          <span><small>Bizga qo'ng'iroq qiling</small><b>+998 90 752 08 83</b></span>
+        </a>
+      </div>
+
+      <button class="cart-btn" id="cartToggle" aria-label="Savatcha">
+        <span>🛒</span>
+        <span class="cart-label">Savatcha</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Kerakli hamma narsa <span>bir joyda</span></h1>
+        <p>Telefonlar, gadjetlar, uy-ro'zg'or, fast food, shuningdek uylar va mashinalar — rasmlari va narxlari bilan. Qulay narxlar va chegirmalar bilan tanlang!</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-primary">Mahsulotlarni ko'rish →</a>
+          <a href="tel:+998907520883" class="btn btn-ghost">📞 +998 90 752 08 83</a>
+        </div>
+        <div class="hero-meta">
+          <span>✅ Original mahsulotlar</span>
+          <span>✅ Naqd / karta / bo'lib to'lash</span>
+          <span>✅ Chamanzor ko'chasi</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card hero-card-1">📱 <span>Telefonlar</span></div>
+        <div class="hero-card hero-card-2">⌚ <span>Gadjetlar</span></div>
+        <div class="hero-card hero-card-3">🏡 <span>Uylar</span></div>
+        <div class="hero-card hero-card-4">🚗 <span>Mashinalar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog -->
+  <main id="catalog" class="catalog">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Mahsulotlar katalogi</h2>
+          <p>Saralang, narxlarni solishtiring va chegirmali takliflarni toping</p>
+        </div>
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="search" id="searchInput" placeholder="Mahsulot qidirish (iPhone, blender, burger...)..." aria-label="Mahsulot qidirish" />
+        </div>
+      </div>
+
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all">Barchasi</button>
+        <button class="filter" data-category="telefon">📱 Telefonlar</button>
+        <button class="filter" data-category="gadjet">⌚ Gadjetlar</button>
+        <button class="filter" data-category="rozgor">🏠 Uy-ro'zg'or</button>
+        <button class="filter" data-category="fastfood">🍔 Fast Food</button>
+        <button class="filter" data-category="uy">🏡 Uylar</button>
+        <button class="filter" data-category="mashina">🚗 Mashinalar</button>
+        <button class="filter filter-sale" data-category="sale">🔥 Chegirmalilar</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>Hech narsa topilmadi. Boshqa so'z bilan qidirib ko'ring 😊</p>
+    </div>
+  </main>
+
+  <!-- Aloqa -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <div class="section-head center">
+        <div>
+          <h2>Biz bilan bog'laning</h2>
+          <p>Savollaringiz bormi? Qo'ng'iroq qiling yoki do'konga keling</p>
+        </div>
+      </div>
+      <div class="contacts-grid">
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h3>Telefon raqam</h3>
+          <a href="tel:+998907520883" class="contact-value">+998 90 752 08 83</a>
+          <p>Qo'ng'iroq va WhatsApp orqali narx, mavjudlik va buyurtma bo'yicha javob beramiz.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <h3>Manzil</h3>
+          <div class="contact-value">Chamanzor ko'chasi, «Keyin» yonida</div>
+          <p>Do'konimizga keling, mahsulotlarni joyida ko'rib va sinab ko'ring.</p>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Chamanzor+ko%27chasi" target="_blank" rel="noopener">Xaritada ko'rish ↗</a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕒</div>
+          <h3>Ish vaqti</h3>
+          <div class="contact-value">Dushanba – Yakshanba</div>
+          <p>09:00 – 21:00 · Yetkazib berish shahar bo'ylab tez amalga oshiriladi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Boy Market. Barcha huquqlar himoyalangan.</span>
+      <span>📞 <a href="tel:+998907520883">+998 90 752 08 83</a> · 📍 Chamanzor ko'chasi, «Keyin» yonida</span>
+    </div>
+  </footer>
+
+  <!-- Savatcha paneli -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savatcha" hidden>
+    <div class="drawer-head">
+      <h3>🛒 Savatcha</h3>
+      <button class="icon-btn" id="cartClose" aria-label="Yopish">✕</button>
+    </div>
+    <div class="cart-restore" id="cartRestore" hidden>
+      <span>♻️ Oldingi savatingiz saqlanib qolgan</span>
+      <button id="restoreCartBtn">Tiklash</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row"><span>Jami:</span><b id="cartTotal">0 so'm</b></div>
+      <div class="cart-save" id="cartSave" hidden></div>
+      <label class="field-label" for="orderName">Ismingiz</label>
+      <input id="orderName" type="text" placeholder="Ismingizni kiriting" />
+      <label class="field-label" for="orderPhone">Telefon raqamingiz</label>
+      <input id="orderPhone" type="tel" placeholder="+998 90 000 00 00" />
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Buyurtma berish (WhatsApp)</button>
+      <p class="cart-note">Yoki bizga qo'ng'iroq qiling: <a href="tel:+998907520883">+998 90 752 08 83</a></p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
